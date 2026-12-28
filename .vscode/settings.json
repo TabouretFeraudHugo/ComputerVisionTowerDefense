@@ -1,0 +1,4 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "dotnet.defaultSolution": "My project (2).sln"
+}
